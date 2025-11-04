@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.effect.*?>
+<?import javafx.scene.layout.*?>
+<VBox spacing="20" style="-fx-background-color: rgba(255, 255, 255, 0.95);              -fx-background-radius: 20;              -fx-padding: 25;              -fx-border-color: #ff6b95;              -fx-border-width: 2;              -fx-border-radius: 20;" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.nutrition_system.CalculatorController">
+    <Label style="-fx-text-fill: #ff6b95; -fx-font-size: 20; -fx-font-weight: bold; -fx-font-family: 'Arial Rounded MT Bold';" text="Калькулятор целей">
+        <effect>
+            <DropShadow color="#ff6b9566" offsetX="1" offsetY="1" radius="3" />
+        </effect>
+    </Label>
+    <GridPane hgap="12" vgap="12">
+        <columnConstraints>
+            <ColumnConstraints hgrow="SOMETIMES" minWidth="10.0" prefWidth="120.0" />
+            <ColumnConstraints hgrow="SOMETIMES" minWidth="10.0" prefWidth="200.0" />
+        </columnConstraints>
+        <rowConstraints>
+            <RowConstraints minHeight="10.0" prefHeight="35.0" vgrow="SOMETIMES" />
+            <RowConstraints />
+            <RowConstraints />
+            <RowConstraints />
+            <RowConstraints />
+            <RowConstraints />
+        </rowConstraints>
+        <Label style="-fx-text-fill: #6a7f5c; -fx-font-weight: bold;" text="⚖ Вес (кг):" GridPane.columnIndex="0" GridPane.rowIndex="0" />
+        <TextField fx:id="weightField" style="-fx-background-radius: 10; -fx-padding: 8; -fx-border-color: #ff9eb5;" GridPane.columnIndex="1" GridPane.rowIndex="0" />
+        <Label style="-fx-text-fill: #6a7f5c; -fx-font-weight: bold;" text="📏 Рост (см):" GridPane.columnIndex="0" GridPane.rowIndex="1" />
+        <TextField fx:id="heightField" style="-fx-background-radius: 10; -fx-padding: 8; -fx-border-color: #ff9eb5;" GridPane.columnIndex="1" GridPane.rowIndex="1" />
+        <Label style="-fx-text-fill: #6a7f5c; -fx-font-weight: bold;" text="🎂 Возраст:" GridPane.columnIndex="0" GridPane.rowIndex="2" />
+        <TextField fx:id="ageField" style="-fx-background-radius: 10; -fx-padding: 8; -fx-border-color: #ff9eb5;" GridPane.columnIndex="1" GridPane.rowIndex="2" />
+        <Label style="-fx-text-fill: #6a7f5c; -fx-font-weight: bold;" text="🚻 Пол:" GridPane.columnIndex="0" GridPane.rowIndex="3" />
+        <HBox spacing="15" GridPane.columnIndex="1" GridPane.rowIndex="3">
+            <RadioButton fx:id="maleRadio" selected="true" style="-fx-text-fill: #6a7f5c; -fx-font-weight: bold;" text="♂ М" />
+            <RadioButton fx:id="femaleRadio" style="-fx-text-fill: #6a7f5c; -fx-font-weight: bold;" text="♀ Ж" />
+        </HBox>
+        <Label style="-fx-text-fill: #6a7f5c; -fx-font-weight: bold;" text="🏃 Активность:" GridPane.columnIndex="0" GridPane.rowIndex="4" />
+        <ComboBox fx:id="activityCombo" prefWidth="150" style="-fx-background-radius: 10; -fx-border-color: #ff9eb5;" GridPane.columnIndex="1" GridPane.rowIndex="4" />
+        <Label style="-fx-text-fill: #6a7f5c; -fx-font-weight: bold;" text="🎯 Цель:" GridPane.columnIndex="0" GridPane.rowIndex="5" />
+        <ComboBox fx:id="goalCombo" prefWidth="150" style="-fx-background-radius: 10; -fx-border-color: #ff9eb5;" GridPane.columnIndex="1" GridPane.rowIndex="5" />
+    </GridPane>
+    <Button maxWidth="200" onAction="#calculate" style="-fx-background-color: linear-gradient(to right, #ff6b95, #ff8eab);                  -fx-text-fill: white;                  -fx-font-weight: bold;                  -fx-background-radius: 15;                  -fx-padding: 12 25 12 25;                  -fx-effect: dropshadow(three-pass-box, rgba(255,107,149,0.3), 8, 0, 0, 3);" text="📊 Рассчитать">
+    </Button>
+    <TextArea fx:id="resultArea" editable="false" prefHeight="180" style="-fx-font-family: 'Consolas';                    -fx-font-size: 13;                    -fx-background-radius: 10;                    -fx-border-color: #ff9eb5;                    -fx-border-radius: 10;                    -fx-text-fill: #5a6e5c;" wrapText="true" />
+</VBox>

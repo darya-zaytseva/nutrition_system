@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
+<?import javafx.scene.effect.DropShadow?>
+<VBox spacing="20" xmlns="http://javafx.com/javafx"
+      xmlns:fx="http://javafx.com/fxml"
+      fx:controller="com.example.nutrition_system.RecommendationsController"
+      style="-fx-background-color: rgba(255, 255, 255, 0.95);
+             -fx-background-radius: 20;
+             -fx-padding: 25;
+             -fx-border-color: #ff6b95;
+             -fx-border-width: 2;
+             -fx-border-radius: 20;">
+    <Label text="💡 Персональные рекомендации"
+           style="-fx-text-fill: #ff6b95; -fx-font-size: 20; -fx-font-weight: bold; -fx-font-family: 'Arial Rounded MT Bold';">
+        <effect>
+            <DropShadow color="#ff6b9566" radius="3" offsetX="1" offsetY="1"/>
+        </effect>
+    </Label>
+    <Button text="🔄 Обновить" onAction="#loadRecommendations" maxWidth="150"
+            style="-fx-background-color: #6a7f5c;
+                 -fx-text-fill: white;
+                 -fx-font-weight: bold;
+                 -fx-background-radius: 15;
+                 -fx-padding: 10 20 10 20;
+                 -fx-effect: dropshadow(three-pass-box, rgba(106,127,92,0.3), 6, 0, 0, 2);">
+    </Button>
+    <TextArea fx:id="recommendationsArea" editable="false" wrapText="true" prefHeight="400"
+              style="-fx-font-family: 'Consolas';
+                   -fx-font-size: 13;
+                   -fx-background-radius: 10;
+                   -fx-border-color: #ff9eb5;
+                   -fx-border-radius: 10;
+                   -fx-text-fill: #5a6e5c;"/>
+</VBox>

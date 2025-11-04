@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
+<?import javafx.scene.effect.DropShadow?>
+<VBox spacing="20" xmlns="http://javafx.com/javafx"
+      xmlns:fx="http://javafx.com/fxml"
+      fx:controller="com.example.nutrition_system.ProductsController"
+      style="-fx-background-color: rgba(255, 255, 255, 0.95);
+             -fx-background-radius: 20;
+             -fx-padding: 25;
+             -fx-border-color: #ff6b95;
+             -fx-border-width: 2;
+             -fx-border-radius: 20;">
+    <Label text="🥗 База продуктов"
+           style="-fx-text-fill: #ff6b95; -fx-font-size: 20; -fx-font-weight: bold; -fx-font-family: 'Arial Rounded MT Bold';">
+        <effect>
+            <DropShadow color="#ff6b9566" radius="3" offsetX="1" offsetY="1"/>
+        </effect>
+    </Label>
+    <HBox spacing="10">
+        <TextField fx:id="searchField" promptText="🔍 Поиск по названию или категории" HBox.hgrow="ALWAYS"
+                   style="-fx-background-radius: 10; -fx-border-color: #ff9eb5;"/>
+        <Button text="🔎 Поиск" onAction="#searchProducts"
+                style="-fx-background-color: #6a7f5c;
+                   -fx-text-fill: white;
+                   -fx-font-weight: bold;
+                   -fx-background-radius: 10;
+                   -fx-effect: dropshadow(three-pass-box, rgba(106,127,92,0.3), 5, 0, 0, 2);">
+        </Button>
+    </HBox>
+    <TableView fx:id="productsTable" prefHeight="300"
+               style="-fx-background-radius: 10; -fx-border-color: #ff9eb5; -fx-border-radius: 10;">
+        <columns>
+            <TableColumn text="🍎 Название" fx:id="nameCol" prefWidth="150"
+                         style="-fx-text-fill: #6a7f5c; -fx-font-weight: bold;"/>
+            <TableColumn text="📂 Категория" fx:id="categoryCol" prefWidth="100"
+                         style="-fx-text-fill: #6a7f5c; -fx-font-weight: bold;"/>
+            <TableColumn text="🔥 Ккал" fx:id="caloriesCol" prefWidth="80"
+                         style="-fx-text-fill: #6a7f5c; -fx-font-weight: bold;"/>
+            <TableColumn text="💪 Белки" fx:id="proteinCol" prefWidth="80"
+                         style="-fx-text-fill: #6a7f5c; -fx-font-weight: bold;"/>
+            <TableColumn text="🥑 Жиры" fx:id="fatCol" prefWidth="80"
+                         style="-fx-text-fill: #6a7f5c; -fx-font-weight: bold;"/>
+            <TableColumn text="🌾 Углеводы" fx:id="carbsCol" prefWidth="80"
+                         style="-fx-text-fill: #6a7f5c; -fx-font-weight: bold;"/>
+        </columns>
+    </TableView>
+    <Button text="➕ Добавить продукт" onAction="#addProduct" maxWidth="200"
+            style="-fx-background-color: linear-gradient(to right, #ff6b95, #ff8eab);
+                 -fx-text-fill: white;
+                 -fx-font-weight: bold;
+                 -fx-background-radius: 15;
+                 -fx-padding: 12 25 12 25;
+                 -fx-effect: dropshadow(three-pass-box, rgba(255,107,149,0.3), 8, 0, 0, 3);">
+    </Button>
+</VBox>

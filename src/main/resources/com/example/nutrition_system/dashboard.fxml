@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.geometry.*?>
+<?import javafx.scene.control.*?>
+<TabPane style="-fx-background-color: linear-gradient(to bottom, #ffafbd 0%, #ffc3a0 50%, #a1ffce 100%);                 -fx-font-family: 'Segoe UI Semibold';" tabClosingPolicy="UNAVAILABLE" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.nutrition_system.DashboardController">
+    <tabs>
+        <Tab text="💻 Калькулятор">
+            <content>
+                <fx:include source="calculator.fxml" />
+            </content>
+        </Tab>
+        <Tab text="📊 Трекер питания">
+            <content>
+                <fx:include source="tracker.fxml" />
+            </content>
+        </Tab>
+        <Tab text="🍽 План питания">
+            <content>
+                <fx:include source="mealplan.fxml" />
+            </content>
+        </Tab>
+        <Tab text="💡 Рекомендации">
+            <content>
+                <fx:include source="recommendations.fxml" />
+            </content>
+        </Tab>
+        <Tab text="🥗 Продукты">
+            <content>
+                <fx:include source="products.fxml" />
+            </content>
+        </Tab>
+    </tabs>
+    <padding>
+        <Insets bottom="10" left="10" right="10" top="10" />
+    </padding>
+</TabPane>

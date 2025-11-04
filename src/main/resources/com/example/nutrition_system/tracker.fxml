@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.effect.*?>
+<?import javafx.scene.layout.*?>
+<VBox spacing="20" style="-fx-background-color: rgba(255, 255, 255, 0.95);              -fx-background-radius: 20;              -fx-padding: 25;              -fx-border-color: #ff6b95;              -fx-border-width: 2;              -fx-border-radius: 20;" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.nutrition_system.TrackerController">
+    <Label style="-fx-text-fill: #ff6b95; -fx-font-size: 20; -fx-font-weight: bold; -fx-font-family: 'Arial Rounded MT Bold';" text="📊 Трекер питания — сегодня">
+        <effect>
+            <DropShadow color="#ff6b9566" offsetX="1" offsetY="1" radius="3" />
+        </effect>
+    </Label>
+    <HBox alignment="CENTER_LEFT" spacing="10">
+        <ComboBox fx:id="productCombo" promptText="🥗 Продукт" style="-fx-background-radius: 10; -fx-border-color: #ff9eb5;" HBox.hgrow="ALWAYS" />
+        <TextField fx:id="quantityField" maxWidth="100" promptText="⚖ Граммы" style="-fx-background-radius: 10; -fx-border-color: #ff9eb5;" />
+        <ComboBox fx:id="mealTimeCombo" maxWidth="120" promptText="🕒 Приём" style="-fx-background-radius: 10; -fx-border-color: #ff9eb5;" />
+        <Button maxWidth="100" onAction="#addEntry" style="-fx-background-color: #6a7f5c;                    -fx-text-fill: white;                    -fx-font-weight: bold;                    -fx-background-radius: 10;                    -fx-effect: dropshadow(three-pass-box, rgba(106,127,92,0.3), 5, 0, 0, 2);" text="➕ Добавить">
+        </Button>
+    </HBox>
+    <TableView fx:id="entriesTable" prefHeight="300" style="-fx-background-radius: 10; -fx-border-color: #ff9eb5; -fx-border-radius: 10;">
+        <columns>
+            <TableColumn fx:id="productCol" prefWidth="200" style="-fx-text-fill: #6a7f5c; -fx-font-weight: bold;" text="🍎 Продукт" />
+            <TableColumn fx:id="qtyCol" prefWidth="80" style="-fx-text-fill: #6a7f5c; -fx-font-weight: bold;" text="⚖ Грамм" />
+            <TableColumn fx:id="mealCol" prefWidth="100" style="-fx-text-fill: #6a7f5c; -fx-font-weight: bold;" text="🕒 Приём" />
+            <TableColumn fx:id="timeCol" prefWidth="150" style="-fx-text-fill: #6a7f5c; -fx-font-weight: bold;" text="⏰ Время" />
+        </columns>
+    </TableView>
+    <Label fx:id="summaryLabel" style="-fx-text-fill: #ff6b95; -fx-font-weight: bold; -fx-font-size: 14; -fx-background-color: #f8f9fa; -fx-padding: 10; -fx-background-radius: 10;" wrapText="true" />
+</VBox>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.effect.*?>
+<?import javafx.scene.layout.*?>
+<VBox spacing="20" style="-fx-background-color: rgba(255, 255, 255, 0.95);              -fx-background-radius: 20;              -fx-padding: 25;              -fx-border-color: #ff6b95;              -fx-border-width: 2;              -fx-border-radius: 20;" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.nutrition_system.MealPlanController">
+    <Label style="-fx-text-fill: #ff6b95; -fx-font-size: 20; -fx-font-weight: bold; -fx-font-family: 'Arial Rounded MT Bold';" text="🍽 План питания на день">
+        <effect>
+            <DropShadow color="#ff6b9566" offsetX="1" offsetY="1" radius="3" />
+        </effect>
+    </Label>
+    <Button maxWidth="200" onAction="#generatePlan" style="-fx-background-color: linear-gradient(to right, #ff6b95, #ff8eab);                  -fx-text-fill: white;                  -fx-font-weight: bold;                  -fx-background-radius: 15;                  -fx-padding: 12 25 12 25;                  -fx-effect: dropshadow(three-pass-box, rgba(255,107,149,0.3), 8, 0, 0, 3);" text="✨ Сгенерировать план">
+    </Button>
+    <TextArea fx:id="planArea" editable="false" prefHeight="400" style="-fx-font-family: 'Consolas';                    -fx-font-size: 13;                    -fx-background-radius: 10;                    -fx-border-color: #ff9eb5;                    -fx-border-radius: 10;                    -fx-text-fill: #5a6e5c;" wrapText="true" />
+</VBox>
